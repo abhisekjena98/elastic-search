@@ -1,8 +1,10 @@
 # Elastic Search Project
 
-Elasticsearch project for learning
+Elasticsearch project for learning.
 
-## Run Elastic search from Docker
+## Run Elasticsearch from Docker
+
+To start Elasticsearch using Docker Compose, run the following command:
 
 ```bash
 docker-compose up
