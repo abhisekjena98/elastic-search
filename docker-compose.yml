@@ -1,0 +1,13 @@
+version: '3.8' # Specifies the Docker Compose file format version
+
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:9.0.0 # Specifies the Elasticsearch Docker image and version
+    container_name: elasticsearch # Assigns a name to the container
+    environment:
+      - discovery.type=single-node # Configures Elasticsearch for a single-node cluster
+      - xpack.security.enabled=false # Disables X-Pack security for simplicity in development (enable for production)
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m # Sets Java heap size for Elasticsearch (adjust based on available RAM)
+    ports:
+      - "9200:9200" # Maps host port 9200 to container port 9200 for HTTP API access
+      - "9300:9300" # Maps host port 9300 to container port 9300 for inter-node communication (even in single-node)
