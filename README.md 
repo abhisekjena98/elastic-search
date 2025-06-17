@@ -4,8 +4,5 @@ Elasticsearch project for learning
 
 ## Run Elastic search from Docker
 
-
-
-```terminal
+```bash
 docker-compose up
-```
