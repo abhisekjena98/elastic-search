@@ -1,1 +1,11 @@
-# Elastic Search project
+# Elastic Search Project
+
+Elasticsearch project for learning
+
+## Run Elastic search from Docker
+
+
+
+```terminal
+docker-compose up
+```
